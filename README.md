@@ -6,6 +6,15 @@ spreadsheet describes one network: its lines, the conductor types and substation
 options available for expansion, nodal demand, reliability targets and the economic
 parameters of the planning problem.
 
+The name comes from the research that uses these systems: Distribution Expansion
+Planning (DEP) using Tabu Search (TS) and Multicriteria Decision Making (MDM).
+
+## Source
+
+The three networks are based on the test data that Jooshaki et al. published on IEEE
+DataPort ([doi:10.21227/81n1-zp95](https://doi.org/10.21227/81n1-zp95)). The lines of
+all three, with their end nodes and lengths, are the same as in that data.
+
 ## Repository contents
 
 | File                    | Nodes | Lines | Substations | Conductor types |
@@ -54,3 +63,10 @@ If you use these data, please reference this repository:
 
 > R. V. Anguita Junior. _DEP-TS-MDM: distribution network test systems_ [data set].
 > GitHub, 2026. https://github.com/rvanguita/DEP-TS-MDM
+
+The networks are based on the data of Jooshaki et al.; please cite it as well:
+
+> M. Jooshaki, A. Abbaspour, M. Fotuhi-Firuzabad, G. Muñoz-Delgado, J. Contreras,
+> M. Lehtonen and J. M. Arroyo. _Test Data and Results for Reliability-Oriented
+> Distribution System Expansion Planning_ [data set]. IEEE DataPort, 2020.
+> https://doi.org/10.21227/81n1-zp95
